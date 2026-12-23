@@ -1,0 +1,5 @@
+Field	Value
+Full Name	CareerBridge Recruiter
+Email	recruiter@example.com
+Password	Recruiter@123
+Role	RECRUITER

@@ -1,0 +1,73 @@
+
+.job-post-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #e8eaf0;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.job-post-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.job-post-form label {
+  font-weight: 600;
+  color: #252b3b;
+}
+
+.job-post-form input,
+.job-post-form select,
+.job-post-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dce0e8;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  background: #fff;
+}
+
+.job-post-form input:focus,
+.job-post-form select:focus,
+.job-post-form textarea:focus {
+  border-color: #2563eb;
+}
+
+.job-post-form small {
+  color: #777;
+}
+
+.job-post-form .full-width {
+  grid-column: 1 / -1;
+}
+
+.job-post-form .form-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.job-post-form button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+@media (max-width: 650px) {
+  .job-post-form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .job-post-form .full-width {
+    grid-column: auto;
+  }
+}
